@@ -4,4 +4,5 @@ Welcome to the My **Wikont** wiki!
 * Python Шпора
 * Django tutorial
 * learning machine 
+* Помилкі та проби
 
